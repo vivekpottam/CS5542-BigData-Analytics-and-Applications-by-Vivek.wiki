@@ -2,9 +2,9 @@ Welcome to ICP1 Wiki, This is In Class Program session for CS5542 - BigData and 
 
 Goal of the session:
 1. Download the Data from the following link into your google drive.a.https://umkc.box.com/s/y3niwfccpumnzbkyunwyznngb1xtd7a6
-2.Mount the google drive to Google Colabnotebook and read the data using python Pandas library.
+2.Mount the google drive to Google Colabnotebook and read the data using python Pandas library
 3.Perform 3 data analysis tasks on the data. 
-4.Create the Github repository.
+4.Create the Github repository
 5.Save the Colab notebook in your Github repository. 
 
 
